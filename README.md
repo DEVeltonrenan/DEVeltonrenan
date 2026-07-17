@@ -1,6 +1,6 @@
-# DEveltonrenan / readme.md
+# DEVeltonrenan / readme.md
 
-### Elton Renan Macedo [DEveltonrenan](https://github.com/DEveltonrenan)
+### Elton Renan Macedo [DEVeltonrenan](https://github.com/DEVeltonrenan)
 
 Data & Software Engineering
 
